@@ -1,0 +1,2 @@
+# trendaura
+trendaura shopppy
