@@ -1,0 +1,41 @@
+<!DOCTYPE  html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Checkout</title>
+        <link rel="stylesheet"href="style.css">
+        </head>
+        <body>
+            <script>
+                let loggedIn=localStorage.getItem("loggedIn");
+                if(loggedIn!=="true"){
+                    window.location.href="login.html";
+                }
+            </script>
+            <div class="checkout-box">
+                <h1>Checkout</h1>
+                <input type="text"placeholder="Enter your name">
+                <input type="text"placeholder="Address">
+                <input type="text"placeholder="City">
+                <input type="text"placeholder="State">
+                <input type="text"placeholder="Email">
+                <input type="text"placeholder="Phone Number">
+                <input type="text"placeholder="pincode">
+                <input type="text"placeholder="Card Number">
+                <input type="text"placeholder="Expiry Date">
+                <input type="text"placeholder="CVV">
+                <button onclick="placeOrder()">
+                    Place Order
+                    </button>
+                    </div>
+                    <script>
+                        function placeOrder(){
+                            window.location.href="success.html";
+                            localStorage.clear();
+                            window.location.href="index.html";
+                        }
+                        </script>
+                        </body>
+                        </html>
+                
